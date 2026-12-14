@@ -1,4 +1,3 @@
-# AnshLambaYoutube
 # AnshLambaYoutube 🚀
 
 Welcome to my learning repository!
